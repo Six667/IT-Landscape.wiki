@@ -1,0 +1,1 @@
+Welkom op de IT Landscape wiki, hier zullen de projecten die voor het vak IT Landscape verwezenlijkt worden gedocumenteerd worden.
