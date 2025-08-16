@@ -34,16 +34,22 @@ docker run --name some wordpress --network some-network
 -e WORDPRESS_DB_NAME=wordpress
 -p 8080:80
 -d wordpress
+<img width="1309" height="60" alt="Docker_Run_Wordpress_" src="https://github.com/user-attachments/assets/40449962-ceca-4cbd-99ae-d5494c5c418a" />
 
-Wanneer je dit hebt uitgevoerd zal je naar localhost:8080 kunnen navigeren waar docker zou moeten draaien zoals in de foto hieronder.
- 
+Wanneer je dit hebt uitgevoerd zal je naar localhost:8080 kunnen navigeren waar docker zou moeten draaien zoals in de foto hieronder. 
+<img width="1917" height="925" alt="Screenshot_Docker_Running" src="https://github.com/user-attachments/assets/cfde2ca8-00af-47e8-97c5-606511b54997" />
+
 Na het selecteren van de taal zal je nog enkele basisinstellingen van je site moeten bepalen zoals de Titel, je gebruikersnaam en passwoord en je email adres.
-Hierna zal je Wordpress moeten installeren en je moeten inloggen met de vooraf ingegeven gebruikersnaam en wachtwoord.
- 
+Hierna zal je Wordpress moeten installeren en je moeten inloggen met de vooraf ingegeven gebruikersnaam en wachtwoord. 
+<img width="1897" height="906" alt="Screenshot_UserInfo_Wordpress" src="https://github.com/user-attachments/assets/c3aae5cc-4683-42f7-9188-2e4bab4447ac" />
+
 Na het voltooien van de registratie kom je uit op het Wordpress dashboard.  Van hieruit kan je de navigatiebalk links gebruiken om verschillende features te gebruiken, voor deze tutorial focussen we ons op pages voor het maken van de CV pagina.
+<img width="1896" height="901" alt="Screenshot_Wordpress_Dashboard" src="https://github.com/user-attachments/assets/97f425e1-8619-450c-b1c3-266452ad6c27" />
+
  
 Hier zien we de verschillende pagina’s en hebben we de optie om een nieuwe pagina aan te maken. Wanneer we dit doen kunnen we uit verschillende patterns kiezen, voor deze toepassing heb ik gekozen voor een template genaamd “portfolio homepage”.
 Wanneer je uiteindelijk bij de editor terechtkomt krijg je talloze opties om je pagina aan te passen op een simpele manier en wanneer je links op het blauwe plusicoon klikt kan je de block inserter gebruiken om tekst, media, designelementen etc. toe te voegen.
 Verder krijg je in Wordpress een herkenbare editor waarvoor je zelf best even de tijd neemt om hem te leren gebruiken.
 
 
+<img width="1888" height="922" alt="Wordpress_Basis_Voorbeeld" src="https://github.com/user-attachments/assets/84fbc50d-c186-4282-bea1-074603e9e9c0" />
