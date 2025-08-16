@@ -12,6 +12,7 @@ docker pull wordpress:beta-php8.4-fpm-alpine
 Nadat deze image geïmporteerd is kunnen we het gaan uitvoeren met het volgende docker run commando:
 
 $ docker run --name some-wordpress --network some-network -d wordpress 
+<img width="1308" height="60" alt="Screenshot_Docker_run_variabelen" src="https://github.com/user-attachments/assets/894b6f80-86fa-419a-93e7-eea134e1e293" />
 
 Je kan dit commando ook wat aanpassen aan je noden maar om de tutorial te vereenvoudigen zal ik het bij de standaard naam houden.
 Indien het niet direct lukt om ook het netwerk al te creeren kan je het volgende commando hiervoor gebruiken: docker network create some-network
