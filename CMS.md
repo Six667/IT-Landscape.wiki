@@ -1,9 +1,9 @@
 CMS of Content Management Systems zijn systemen waarmee je gemakkelijk digitale toepassingen kan verwezenlijken zonder diepgaande technische kennis. In deze wiki entry zal ik via Docker een CMS gebruiken om een website te maken en hiervoor instructies documenteren.
-Het CMS dat ik heb gekozen is Wordpress, …..
-Websites die het ook gebruiken zijn…..
-De pregrammeertaal die Wordpress gebruikt zijn ……..
-1.	Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
-https://hub.docker.com/_/wordpress
+Het CMS dat ik heb gekozen is Wordpress, deze is geschreven in PHP als kern samen met Javascript voor interactieve onderdelen, het gebruikt HTML voor paginastructuur en CSS voor styling. Als database gebruikt Wordpress SQL voor opslag.
+De websites van BBC America, Techcrunch, Sony music en andere bekende bedrijven gebruiken Wordpress, het bereik van deze toepassing is dus ruim.
+Als voornaamste bron voor deze tutorial heb ik gebruik gemaakt van de Docker hub wordpress documentatie. https://hub.docker.com/_/wordpress
+
+
 Om te beginnen zullen we Wordpress moeten inladen op Docker, dit doen we via een terminal waarop we het volgende docker pull commando uitvoeren: docker pull wordpress:beta-php8.4-fpm-alpine
 Nadat deze image geïmporteerd is kunnen we het gaan uitvoeren met het volgende docker run commando: $ docker run --name some-wordpress --network some-network -d wordpress 
 Je kan dit commando ook wat aanpassen aan je noden maar om de tutorial te vereenvoudigen zal ik het bij de standaard naam houden.
