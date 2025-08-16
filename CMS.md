@@ -23,6 +23,7 @@ docker run --name some-mysql --network some-network
 -e MYSQL_DATABASE=wordpress
 -e MYSQL_USER=wp_user
 -e MYSQL_PASSWORD=wp_pass
+<img width="1368" height="253" alt="Docker_Run_DB" src="https://github.com/user-attachments/assets/273bba59-af5a-4b49-aba6-0b12509b6554" />
 
 Hierna kan je de Wordpress container uitvoeren met de nodige omgevingsvariabelen:
 
