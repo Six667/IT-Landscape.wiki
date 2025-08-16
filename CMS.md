@@ -40,4 +40,7 @@ Hierna zal je Wordpress moeten installeren en je moeten inloggen met de vooraf i
 Na het voltooien van de registratie kom je uit op het Wordpress dashboard.  Van hieruit kan je de navigatiebalk links gebruiken om verschillende features te gebruiken, voor deze tutorial focussen we ons op pages voor het maken van de CV pagina.
  
 Hier zien we de verschillende pagina’s en hebben we de optie om een nieuwe pagina aan te maken. Wanneer we dit doen kunnen we uit verschillende patterns kiezen, voor deze toepassing heb ik gekozen voor een template genaamd “portfolio homepage”.
-Wanneer je uiteindelijk bij de editor terechtkomt krijg je talloze opties om je pagina aan te passen op een simpele manier en wanneer je links op het blauwe plusicoon klikt kan je de block inserter gebruiken om tekst, media, designelementen etc. toe te voegen. 
+Wanneer je uiteindelijk bij de editor terechtkomt krijg je talloze opties om je pagina aan te passen op een simpele manier en wanneer je links op het blauwe plusicoon klikt kan je de block inserter gebruiken om tekst, media, designelementen etc. toe te voegen.
+Verder krijg je in Wordpress een herkenbare editor waarvoor je zelf best even de tijd neemt om hem te leren gebruiken.
+
+
