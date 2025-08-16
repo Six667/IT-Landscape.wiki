@@ -7,6 +7,7 @@ Als voornaamste bron voor deze tutorial heb ik gebruik gemaakt van de Docker hub
 Om te beginnen zullen we Wordpress moeten inladen op Docker, dit doen we via een terminal waarop we het volgende docker pull commando uitvoeren: 
 
 docker pull wordpress:beta-php8.4-fpm-alpine
+<img width="1388" height="321" alt="Screenshot_Docker_Pull_Wordpress" src="https://github.com/user-attachments/assets/d3ba3a55-c409-4538-b682-368f4d4310c2" />
 
 Nadat deze image geïmporteerd is kunnen we het gaan uitvoeren met het volgende docker run commando:
 
