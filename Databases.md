@@ -1,6 +1,7 @@
 In deze Wiki entry zullen we een MongoDB databank opzetten en beheren via Docker compose.
 
-Om te beginnen hebben we een betrouwbare bron nodig om de nodige informatie over de MongoDB toepassing in te leiden. Hiervoor heb ik Docker hub gebruikt omdat het een extensieve en overzichtelijke weergave biedt. https://hub.docker.com/_/mongo
+Eerst wat meer uitleg over MongoDB en MySQL databases.
+
 
 Om te beginnen hebben we een bron nodig om de nodige informatie over de MongoDB toepassing in te leiden. Hiervoor heb ik de officiele MongoDB documentatie gebruikt. https://www.mongodb.com/resources/products/compatibilities/docker In deze documentatie is een segment aanwezig voor het gebruik van MongoDB met Docker Compose.
 
@@ -34,7 +35,7 @@ Vanuit het folder dat het docker-compose.yaml file bevat open je vervolgens een 
 Wanneer dit commando uitgevoerd is zal je de keuze krijgen om het resultaat in Docker desktop te bekijken, voor deze tutorial heb ik deze optie gekozen.
 <img width="1457" height="757" alt="docker-compose_uitgevoerd" src="https://github.com/user-attachments/assets/e90b23f4-4680-46f5-b7cf-6631195b5fc2" />
 
-De container voor je MongoDB zal ook toegevoegd worden aan je Docker desktop applicatie, waar je het kan beheren.
+De container voor je MongoDB zal ook toegevoegd zijn aan je Docker desktop applicatie, waar je het kan beheren.
 
 
 
