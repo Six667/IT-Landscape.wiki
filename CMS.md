@@ -1,35 +1,35 @@
-CMS of Content Management Systems zijn systemen waarmee je gemakkelijk digitale toepassingen kan verwezenlijken zonder diepgaande technische kennis. In deze wiki entry zal ik via Docker een CMS gebruiken om een website te maken en hiervoor instructies documenteren.
+CMS, of Content Management Systems zijn systemen waarmee je gemakkelijk digitale toepassingen kan realiseren zonder diepgaande technische kennis. In deze wiki entry zal ik via Docker een CMS gebruiken om een website te maken en hiervoor instructies documenteren.
 Het CMS waarvoor ik heb gekozen is Wordpress, deze is geschreven in PHP als kern samen met Javascript voor interactieve onderdelen, het gebruikt HTML voor paginastructuur en CSS voor styling. Als database gebruikt Wordpress MySQL.
 De websites van BBC America, Techcrunch, Sony music en andere bekende bedrijven gebruiken Wordpress, het bereik van deze toepassing is dus ruim.
-Als voornaamste bron voor deze tutorial heb ik gebruik gemaakt van de Docker hub wordpress documentatie. https://hub.docker.com/_/wordpress
+Als voornaamste bron voor deze tutorial heb ik gebruikgemaakt van de Docker hub wordpress documentatie. https://hub.docker.com/_/wordpress
 
 Om te beginnen zullen we Wordpress moeten inladen op Docker, dit doen we via een terminal waarop we het volgende docker pull commando uitvoeren: 
 
-docker pull wordpress:beta-php8.4-fpm-alpine
+`docker pull wordpress:beta-php8.4-fpm-alpine`
 <img width="1388" height="321" alt="Screenshot_Docker_Pull_Wordpress" src="https://github.com/user-attachments/assets/d3ba3a55-c409-4538-b682-368f4d4310c2" />
 
 Hierna maken we het netwerk aan waar Wordpress op zal werken met het volgende commando.
 
-docker network create some-network
+`docker network create some-network`
 
-Ook vereist Wordpress een databank om te kunnen functioneren, deze maak je aan met het volgende commando, deze commando's kan je aanpassen indien nodig.
+Ook vereist Wordpress een databank om te kunnen functioneren, deze maak je aan met het volgende commando, dit commando kan je aanpassen indien nodig.
 
-docker run --name some-mysql --network some-network
+`docker run --name some-mysql --network some-network
 -e MYSQL_ROOT_PASSWORD=rootpass
 -e MYSQL_DATABASE=wordpress
 -e MYSQL_USER=wp_user
--e MYSQL_PASSWORD=wp_pass
+-e MYSQL_PASSWORD=wp_pass`
 <img width="1368" height="253" alt="Docker_Run_DB" src="https://github.com/user-attachments/assets/273bba59-af5a-4b49-aba6-0b12509b6554" />
 
 Hierna kan je de Wordpress container uitvoeren met de nodige omgevingsvariabelen:
 
-docker run --name some wordpress --network some-network
+`docker run --name some wordpress --network some-network
 -e WORDPRESS_DB_HOST=some-mysql:3306
 -e WORDPRESS_DB_USER=WP-user
 -e WORDPRESS_DB_PASSWORD=WP-pass
 -e WORDPRESS_DB_NAME=wordpress
 -p 8080:80
--d wordpress
+-d wordpress`
 <img width="1309" height="60" alt="Docker_Run_Wordpress_" src="https://github.com/user-attachments/assets/40449962-ceca-4cbd-99ae-d5494c5c418a" />
 
 Wanneer je dit hebt uitgevoerd zal je naar localhost:8080 kunnen navigeren waar docker zou moeten draaien zoals in de foto hieronder. 
