@@ -47,5 +47,5 @@ Hier zien we de verschillende pagina’s en hebben we de optie om een nieuwe pag
 Wanneer je uiteindelijk bij de editor terechtkomt krijg je talloze opties om je pagina aan te passen op een simpele manier en wanneer je links op het blauwe plusicoon klikt kan je de block inserter gebruiken om tekst, media, designelementen etc. toe te voegen.
 Verder krijg je in Wordpress een herkenbare editor waarvoor je zelf best even de tijd neemt om hem te leren gebruiken.
 
-Hier is al een zeer basis voorbeeld van het soort site dat je kan maken op een korte tijd.
+Hier is al een zeer basis voorbeeld van het soort site dat je kan maken met Wordpress op een korte tijd.
 <img width="1888" height="922" alt="Wordpress_Basis_Voorbeeld" src="https://github.com/user-attachments/assets/84fbc50d-c186-4282-bea1-074603e9e9c0" />
