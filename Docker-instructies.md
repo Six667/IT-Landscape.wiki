@@ -17,13 +17,13 @@ Nadat deze basis gelegd was kopieert de volgende lijn van het dockerfile onze ap
 De laatste lijn van dit dockerfile bepaalt de standaard commando’s om uit te voeren wanneer men dit een container start vanuit deze image.
 ![Dockerfile_Voorbeeld](https://github.com/user-attachments/assets/d38f7d93-3fb1-4743-90d3-fef0c6ed645b)
 
- Om deze uit te voeren zullen we een terminal moeten opstarten en het volgende commando uitvoeren. Docker build -t getting-started . 
+ Om deze uit te voeren zullen we een terminal moeten opstarten en het volgende commando uitvoeren. `Docker build -t getting-started . `
 Het Docker build commando is een process waarbij Docker een image bouwt aan de hand van een dockerfile.
 De -t in dit commando tagt onze image, waarna we verwijzen naar de naam van de image die uitgevoerd moet worden. Ten slotte betekent de “ .” aan het einde van het commando dat Docker in deze directory moet zoeken naar de dockerfile.
 ![Docker_Build_Voorbeeld](https://github.com/user-attachments/assets/80c3f065-6e04-4941-ad5d-977035698448)
 
 
-Nu we onze image hebben uitgebouwd kunnen we de applicatie uitvoeren met het volgende commando: docker run -dp 3000:3000 getting-started
+Nu we onze image hebben uitgebouwd kunnen we de applicatie uitvoeren met het volgende commando: `docker run -dp 3000:3000 getting-started`
 ![Docker_Run_Voorbeeld](https://github.com/user-attachments/assets/011aab8f-1d4a-4542-8b93-267d7d9bafbd)
 
  
@@ -49,4 +49,6 @@ In dit compose bestand worden twee containers aangemaakt, waarvan de ene een nod
 De spelling in deze text heb ik laten nakijken door ChatGPT. Hiervoor heb ik het volgende commando gebruikt om te voldoen aan de voorwaarden voor het gebruik van generatieve AI voor het vak IT Landscape: 
 ![image](https://github.com/user-attachments/assets/a4eacb00-6560-4142-8a35-a3b9e1e18c2c)
 Haal aub. de spelfouten uit de volgende text, geef geen grammaticale of structurele suggesties. Genereer geen nieuwe text en geef enkel de schrijffouten. [Wiki entry].
+
+
 
