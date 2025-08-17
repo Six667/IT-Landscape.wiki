@@ -1,7 +1,8 @@
 In deze Wiki entry zullen we een MongoDB databank opzetten en beheren via Docker compose.
 
 Eerst wat meer uitleg over MongoDB en MySQL databases.
-
+MongoDB is een opensource database geschreven in C++, die documenten met flexibele structuur in BSON (Binary JSON) formaat opslaat.
+MySQL is een opensourse relationeel databasebeheersysteem, enkele voordelen aan MYSQL zijn dat het compatibel is met meerdere programmeertalen, dat het grbruiksvriendelijk is en dat het replicatie tussen verschillende releases/versies ondersteunt.
 
 Om te beginnen hebben we een bron nodig om de nodige informatie over de MongoDB toepassing in te leiden. Hiervoor heb ik de officiele MongoDB documentatie gebruikt. https://www.mongodb.com/resources/products/compatibilities/docker In deze documentatie is een segment aanwezig voor het gebruik van MongoDB met Docker Compose.
 
